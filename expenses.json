@@ -1,0 +1,14 @@
+[
+  {
+    "description": "breakfast",
+    "amount": 7000.0,
+    "category": "Food",
+    "date": "2026-03-08"
+  },
+  {
+    "description": "Stationery",
+    "amount": 2000.0,
+    "category": "Academics",
+    "date": "2026-03-08"
+  }
+]
