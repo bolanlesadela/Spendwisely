@@ -1,4 +1,4 @@
-# Spendwise
+# Spendwisely
 
 A student expense tracker built with Python and Streamlit.
 
